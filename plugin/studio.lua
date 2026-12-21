@@ -1,0 +1,1 @@
+require("config.studio").setup()
