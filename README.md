@@ -6,6 +6,14 @@ A LazyVim configuration for a centered, 100-column editor with a pure black back
 
 [Colors](#reading-the-colors) · [Documentation](#documentation-and-navigation) · [Diagnostics](#diagnostics) · [Zig](#zig-library-and-examples) · [Build](#build-and-run-the-active-file-or-project) · [Debug](#inspect-and-debug) · [Customize](#customization) · [Troubleshooting](#troubleshooting)
 
+## Color variants
+
+![Zig sample rendered with the four Prism palettes](docs/variants.png)
+
+Switch with `:colorscheme prism-black-v2`, `:colorscheme prism-graphite` or `:colorscheme prism-midnight`. Restore the original default with `:colorscheme prism-black`. The comparison uses Tree-sitter captures without a language server.
+
+The three alternatives soften ordinary syntax, keep six chain accents and distinguish floating surfaces from the editor. When a diagnostic opens on cursor hold, its border shows severity and the affected range on the current line is shaded until movement. Zig highlights error handling, compile-time keywords and identifiers named `allocator` or `Allocator`. The allocator cue is name-based.
+
 ## Try it alongside your existing Neovim setup
 
 Tested on Linux with Neovim 0.12.6. Install Git, a C toolchain, curl, tar, the Tree-sitter CLI, ripgrep and fd. Use a true-color terminal and a Nerd Font. Language servers, GDB, compilers, runtimes and project dependencies are separate installations.

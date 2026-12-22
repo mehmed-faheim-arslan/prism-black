@@ -1,4 +1,4 @@
-if vim.g.colors_name == "carbonfox" or vim.g.colors_name == "inkstone" or vim.g.colors_name == "glacier" or vim.g.colors_name == "prism" or vim.g.colors_name == "prism-black" then return end
+if vim.g.prism_v2_active or vim.g.colors_name == "carbonfox" or vim.g.colors_name == "inkstone" or vim.g.colors_name == "glacier" or vim.g.colors_name == "prism" or vim.g.colors_name == "prism-black" then return end
 
 -- Make highlight groups transparent while preserving their other attributes
 local function make_transparent(name)

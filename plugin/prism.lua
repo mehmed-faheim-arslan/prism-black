@@ -26,7 +26,7 @@ local function steps(node)
 end
 
 vim.treesitter.query.add_predicate("prism-level?", function(match, _, _, pred)
-  if vim.g.colors_name ~= "prism" and vim.g.colors_name ~= "prism-black" then return false end
+  if not vim.g.prism_v2_active and vim.g.colors_name ~= "prism" and vim.g.colors_name ~= "prism-black" then return false end
   local node = match[pred[2]][1]:parent()
   local level = steps(node)
   while node and node:type() ~= "block" do
@@ -37,3 +37,4 @@ vim.treesitter.query.add_predicate("prism-level?", function(match, _, _, pred)
   end
   return (level - 1) % 6 + 1 == tonumber(pred[3])
 end, { force = true })
+vim.treesitter.query.add_predicate("prism-v2?", function() return vim.g.prism_v2_active == true end, { force = true })

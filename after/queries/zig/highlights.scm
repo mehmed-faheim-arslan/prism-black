@@ -53,3 +53,8 @@
 (["==" "!=" "<" ">" "<=" ">="] @prism.comparison (#set! priority 140))
 (["and" "or" "!"] @prism.logical (#set! priority 140))
 ((binary_expression ["+" "-" "*" "/" "%"] @prism.math) (#set! priority 140))
+
+(["try" "catch" "errdefer"] @prism.error (#prism-v2?) (#set! priority 160))
+("comptime" @prism.compile (#prism-v2?) (#set! priority 160))
+((builtin_identifier) @prism.import (#eq? @prism.import "@import") (#prism-v2?) (#set! priority 165))
+((identifier) @prism.allocator (#any-of? @prism.allocator "allocator" "Allocator") (#prism-v2?) (#set! priority 160))
