@@ -2,7 +2,7 @@
 
 A LazyVim configuration for a centered, 100-column editor with a pure black background. Six accent colors trace chained calls and nested fields. The same build and run shortcuts follow the active file across languages.
 
-[Shortcut guide](docs/shortcuts.md) · [Palette](colors/prism-black.lua) · [Project detection](lua/config/project.lua)
+[Shortcut guide](docs/shortcuts.md) · [V2 palette](lua/config/prism_v2.lua) · [Project detection](lua/config/project.lua)
 
 [Colors](#reading-the-colors) · [Documentation](#documentation-and-navigation) · [Diagnostics](#diagnostics) · [Zig](#zig-library-and-examples) · [Build](#build-and-run-the-active-file-or-project) · [Debug](#inspect-and-debug) · [Customize](#customization) · [Troubleshooting](#troubleshooting)
 
@@ -10,7 +10,7 @@ A LazyVim configuration for a centered, 100-column editor with a pure black back
 
 ![Zig sample rendered with the four Prism palettes](docs/variants.png)
 
-Switch with `:colorscheme prism-black-v2`, `:colorscheme prism-graphite` or `:colorscheme prism-midnight`. Restore the original default with `:colorscheme prism-black`. The comparison uses Tree-sitter captures without a language server.
+Switch with `:colorscheme prism-black-v2`, `:colorscheme prism-graphite` or `:colorscheme prism-midnight`. V2 is the default. Select the original with `:colorscheme prism-black`. The comparison uses Tree-sitter captures without a language server.
 
 The three alternatives soften ordinary syntax, keep six chain accents and distinguish floating surfaces from the editor. When a diagnostic opens on cursor hold, its border shows severity and the affected range on the current line is shaded until movement. Zig highlights error handling, compile-time keywords and identifiers named `allocator` or `Allocator`. The allocator cue is name-based.
 
